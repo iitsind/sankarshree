@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>शंकर श्री Restorent | Restaurant & Event Celebrations</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for Royal Typography & Hindi Support -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tiro+Devanagari+Hindi:wght@400&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        royal: {
+                            950: '#050e1d',
+                            900: '#0a192f',
+                            800: '#112645',
+                            700: '#1a365d',
+                        },
+                        gold: {
+                            300: '#fde08d',
+                            400: '#f5c748',
+                            500: '#d4af37',
+                            600: '#aa8220',
+                        },
+                        cream: '#fdf8e7',
+                        crimson: '#b91c1c'
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                        royal: ['"Cinzel Decorative"', 'serif'],
+                        hindi: ['"Tiro Devanagari Hindi"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Royal Poster Styling */
+        body {
+            background-color: #050e1d;
+            background-image: 
+                radial-gradient(circle at 50% 0%, rgba(26, 54, 93, 0.7) 0%, rgba(5, 14, 29, 0.98) 70%),
+                radial-gradient(rgba(212, 175, 55, 0.08) 1px, transparent 1px);
+            background-size: 100% 100%, 24px 24px;
+            color: #f8fafc;
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #fde08d 0%, #d4af37 50%, #aa8220 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gold-border-glow {
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            box-shadow: 0 4px 25px -5px rgba(212, 175, 55, 0.15);
+        }
+
+        .gold-border-glow:hover {
+            border-color: rgba(253, 224, 141, 0.85);
+            box-shadow: 0 8px 30px -5px rgba(212, 175, 55, 0.3);
+        }
+
+        .royal-badge {
+            background: linear-gradient(180deg, #fffdf5 0%, #f9ecc6 100%);
+            border: 3px solid #d4af37;
+            box-shadow: 0 0 0 3px #0a192f, 0 0 25px rgba(212, 175, 55, 0.5);
+        }
+
+        /* Subtle Lantern Sway Animation */
+        @keyframes sway {
+            0%, 100% { transform: rotate(-2.5deg); }
+            50% { transform: rotate(2.5deg); }
+        }
+        .lantern-sway {
+            transform-origin: top center;
+            animation: sway 4s ease-in-out infinite;
+        }
+        .lantern-sway-delayed {
+            transform-origin: top center;
+            animation: sway 4.5s ease-in-out infinite reverse;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #050e1d;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #aa8220;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold-500 selection:text-royal-950">
+
+    <!-- Top Sticky Navigation -->
+    <header class="sticky top-0 z-40 bg-royal-950/90 backdrop-blur-md border-b border-gold-500/20">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-full bg-gradient-to-br from-gold-300 to-gold-600 flex items-center justify-center text-royal-950 font-bold shadow-md">
+                    <i class="fa-solid fa-utensils text-sm"></i>
+                </div>
+                <div>
+                    <span class="font-hindi text-lg font-bold text-gold-300 leading-none block">शंकर श्री</span>
+                    <span class="font-serif italic text-xs text-cream/90 tracking-wider">Restorent</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+                <a href="#services" class="hover:text-gold-300 transition">Services & Events</a>
+                <a href="#menu" class="hover:text-gold-300 transition">Special Menu</a>
+                <a href="#booking" class="hover:text-gold-300 transition">Book / Order</a>
+            </nav>
+
+            <div class="flex items-center gap-2">
+                <a href="tel:+919955276942" class="bg-royal-800 hover:bg-royal-700 border border-gold-500/40 text-gold-300 font-bold text-xs sm:text-sm px-3.5 py-2 rounded-full transition transform active:scale-95 flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-xs text-gold-400"></i>
+                    <span class="hidden sm:inline">+91 99552 76942</span>
+                    <span class="sm:hidden">Call</span>
+                </a>
+                <a href="#booking" class="bg-gradient-to-r from-gold-400 to-gold-600 hover:from-gold-300 hover:to-gold-500 text-royal-950 font-bold text-xs sm:text-sm px-4 py-2 rounded-full shadow-lg shadow-gold-500/20 transition transform active:scale-95 flex items-center gap-1.5">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>Book Now</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION (Inspired by Your Poster) -->
+    <section class="relative overflow-hidden pt-8 pb-14 md:pt-14 md:pb-20 px-4">
+        <!-- Decorative Hanging Lantern SVGs (Left & Right) -->
+        <div class="hidden sm:block absolute top-0 left-6 lg:left-16 lantern-sway opacity-90 pointer-events-none">
+            <svg width="56" height="150" viewBox="0 0 60 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <line x1="30" y1="0" x2="30" y2="55" stroke="#D4AF37" stroke-width="2" stroke-dasharray="3 2"/>
+                <path d="M22 55H38L44 68H16L22 55Z" fill="#D4AF37"/>
+                <rect x="17" y="68" width="26" height="38" rx="4" fill="url(#lanternGlow)" stroke="#AA8220" stroke-width="2"/>
+                <path d="M16 106H44L35 118H25L16 106Z" fill="#D4AF37"/>
+                <circle cx="30" cy="122" r="3" fill="#FDE08D"/>
+                <defs>
+                    <radialGradient id="lanternGlow" cx="0.5" cy="0.5" r="0.5">
+                        <stop offset="0%" stop-color="#FFFBEB"/>
+                        <stop offset="55%" stop-color="#FBBF24"/>
+                        <stop offset="100%" stop-color="#D97706"/>
+                    </radialGradient>
+                </defs>
+            </svg>
+        </div>
+
+        <div class="hidden sm:block absolute top-0 right-6 lg:right-16 lantern-sway-delayed opacity-90 pointer-events-none">
+            <svg width="56" height="150" viewBox="0 0 60 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <line x1="30" y1="0" x2="30" y2="55" stroke="#D4AF37" stroke-width="2" stroke-dasharray="3 2"/>
+                <path d="M22 55H38L44 68H16L22 55Z" fill="#D4AF37"/>
+                <rect x="17" y="68" width="26" height="38" rx="4" fill="url(#lanternGlow2)" stroke="#AA8220" stroke-width="2"/>
+                <path d="M16 106H44L35 118H25L16 106Z" fill="#D4AF37"/>
+                <circle cx="30" cy="122" r="3" fill="#FDE08D"/>
+                <defs>
+                    <radialGradient id="lanternGlow2" cx="0.5" cy="0.5" r="0.5">
+                        <stop offset="0%" stop-color="#FFFBEB"/>
+                        <stop offset="55%" stop-color="#FBBF24"/>
+                        <stop offset="100%" stop-color="#D97706"/>
+                    </radialGradient>
+                </defs>
+            </svg>
+        </div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <!-- Royal Emblem / Logo Recreation -->
+            <div class="inline-block mb-6">
+                <div class="flex justify-center items-center gap-3 text-gold-400 mb-1">
+                    <i class="fa-solid fa-utensils text-lg opacity-80"></i>
+                    <div class="w-12 h-12 rounded-full bg-royal-800 border-2 border-gold-400 flex items-center justify-center shadow-lg">
+                        <i class="fa-solid fa-hat-chef text-2xl text-white"></i>
+                        <!-- Fallback icon if hat-chef isn't in free FA -->
+                        <i class="fa-solid fa-bell-concierge text-xl text-gold-300"></i>
+                    </div>
+                    <i class="fa-solid fa-spoon text-lg opacity-80"></i>
+                </div>
+
+                <div class="royal-badge px-7 py-4 sm:px-12 sm:py-5 rounded-3xl relative">
+                    <div class="flex items-center justify-between gap-3">
+                        <i class="fa-solid fa-leaf text-emerald-600 text-lg sm:text-2xl -rotate-45"></i>
+                        <div>
+                            <h1 class="font-hindi text-4xl sm:text-5xl md:text-6xl font-bold text-red-700 tracking-wide drop-shadow-sm">
+                                शंकर श्री
+                            </h1>
+                            <p class="font-serif italic font-bold text-2xl sm:text-3xl text-royal-900 -mt-1">
+                                Restorent
+                            </p>
+                        </div>
+                        <i class="fa-solid fa-leaf text-emerald-600 text-lg sm:text-2xl rotate-45"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tagline & Service Pills -->
+            <p class="text-gold-300 font-serif italic text-lg sm:text-2xl mb-4">
+                Fine Dining, Delicious  & Memorable Celebrations
+            </p>
+
+            <!-- Poster Categories Pills -->
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-2.5 max-w-2xl mx-auto mb-8">
+                <span class="px-3.5 py-1.5 rounded-full bg-royal-800/90 border border-gold-500/40 text-gold-300 text-xs sm:text-sm font-medium">
+                    <i class="fa-solid fa-bowl-food mr-1.5 text-gold-400"></i>Restaurant
+                </span>
+                <span class="px-3.5 py-1.5 rounded-full bg-royal-800/90 border border-gold-500/40 text-white text-xs sm:text-sm font-medium">
+                    <i class="fa-solid fa-champagne-glasses mr-1.5 text-gold-400"></i>Small Parties
+                </span>
+                <span class="px-3.5 py-1.5 rounded-full bg-royal-800/90 border border-gold-500/40 text-gold-300 text-xs sm:text-sm font-medium">
+                    <i class="fa-solid fa-cake-candles mr-1.5 text-gold-400"></i>Birthday
+                </span>
+                <span class="px-3.5 py-1.5 rounded-full bg-royal-800/90 border border-gold-500/40 text-gold-300 text-xs sm:text-sm font-medium">
+                    <i class="fa-solid fa-ring mr-1.5 text-gold-400"></i>Ring Ceremony
+                </span>
+                <span class="px-3.5 py-1.5 rounded-full bg-royal-800/90 border border-gold-500/40 text-gold-300 text-xs sm:text-sm font-medium">
+                    <i class="fa-solid fa-heart mr-1.5 text-gold-400"></i>Anniversary
+                </span>
+                <span class="px-3.5 py-1.5 rounded-full bg-royal-800/90 border border-gold-500/40 text-gold-300 text-xs sm:text-sm font-medium">
+                    <i class="fa-solid fa-mug-hot mr-1.5 text-gold-400"></i>Kitty Party
+                </span>
+                <span class="px-3.5 py-1.5 rounded-full bg-royal-800/90 border border-gold-500/40 text-gold-300 text-xs sm:text-sm font-medium">
+                    <i class="fa-solid fa-sparkles mr-1.5 text-gold-400"></i>Special Events
+                </span>
+            </div>
+
+            <!-- Primary CTA Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5">
+                <a href="#booking" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-400 hover:to-emerald-500 text-white font-bold text-base shadow-xl shadow-emerald-950/50 transition transform active:scale-95 flex items-center justify-center gap-2.5">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>Order / Book on WhatsApp</span>
+                </a>
+                <a href="tel:+919955276942" class="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-gradient-to-r from-gold-400 to-gold-600 hover:from-gold-300 hover:to-gold-500 text-royal-950 font-bold text-base shadow-xl shadow-gold-500/20 transition transform active:scale-95 flex items-center justify-center gap-2.5">
+                    <i class="fa-solid fa-phone-volume text-lg"></i>
+                    <span>Call Now: +91 99552 76942</span>
+                </a>
+                <a href="#menu" class="w-full sm:w-auto px-6 py-3.5 rounded-2xl bg-royal-800/80 hover:bg-royal-700 border border-gold-500/40 text-gold-300 font-semibold text-base transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span>Menu</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Decorative Divider -->
+    <div class="flex items-center justify-center gap-3 max-w-md mx-auto px-6 opacity-75">
+        <div class="h-px bg-gradient-to-r from-transparent to-gold-500 flex-1"></div>
+        <div class="w-2 h-2 rotate-45 bg-gold-400"></div>
+        <div class="w-3 h-3 rotate-45 border border-gold-400"></div>
+        <div class="w-2 h-2 rotate-45 bg-gold-400"></div>
+        <div class="h-px bg-gradient-to-l from-transparent to-gold-500 flex-1"></div>
+    </div>
+
+    <!-- SERVICES & EVENT CELEBRATIONS SHOWCASE -->
+    <section id="services" class="py-14 px-4 max-w-6xl mx-auto">
+        <div class="text-center mb-10">
+            <span class="text-xs uppercase tracking-[0.2em] text-gold-400 font-semibold">Our Hospitality & Venues</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold gold-gradient-text mt-1">Celebrations & Dining Services</h2>
+            <p class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto mt-2">
+                Click on any service below to instantly pre-select it in your WhatsApp booking form.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <!-- Card 1: Restaurant & Food Order -->
+            <div onclick="selectServiceAndScroll('Food Order (Restaurant)')" class="cursor-pointer bg-royal-900/80 backdrop-blur-sm rounded-2xl p-6 gold-border-glow transition duration-300 group flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/30 flex items-center justify-center text-gold-400 text-xl mb-4 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gold-300 mb-2">Family Restaurant & Takeaway</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                        Freshly prepared North Indian, Chinese, South Indian, Tandoori platters, and sweets delivered hot or served in our cozy family dining hall.
+                    </p>
+                </div>
+                <div class="flex items-center justify-between pt-3 border-t border-gold-500/20 text-xs font-semibold text-gold-400">
+                    <span>Dine-in & Home Delivery</span>
+                    <span class="group-hover:translate-x-1 transition">Order Now <i class="fa-solid fa-arrow-right ml-1"></i></span>
+                </div>
+            </div>
+
+            <!-- Card 2: Birthday Parties -->
+            <div onclick="selectServiceAndScroll('Birthday Party')" class="cursor-pointer bg-royal-900/80 backdrop-blur-sm rounded-2xl p-6 gold-border-glow transition duration-300 group flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/30 flex items-center justify-center text-gold-400 text-xl mb-4 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-cake-candles"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gold-300 mb-2">Birthday Celebrations</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                        Make every birthday unforgettable with customized balloon & theme decor, delicious buffet starters, cake table setup, and music.
+                    </p>
+                </div>
+                <div class="flex items-center justify-between pt-3 border-t border-gold-500/20 text-xs font-semibold text-gold-400">
+                    <span>20 – 150 Guests Capacity</span>
+                    <span class="group-hover:translate-x-1 transition">Book Party <i class="fa-solid fa-arrow-right ml-1"></i></span>
+                </div>
+            </div>
+
+            <!-- Card 3: Ring Ceremony -->
+            <div onclick="selectServiceAndScroll('Ring Ceremony')" class="cursor-pointer bg-royal-900/80 backdrop-blur-sm rounded-2xl p-6 gold-border-glow transition duration-300 group flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/30 flex items-center justify-center text-gold-400 text-xl mb-4 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-ring"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gold-300 mb-2">Ring Ceremony & Engagement</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                        Elegant floral stage backdrop, royal welcome drinks, multi-course vegetarian feast, and attentive hospitality for your big milestone.
+                    </p>
+                </div>
+                <div class="flex items-center justify-between pt-3 border-t border-gold-500/20 text-xs font-semibold text-gold-400">
+                    <span>Royal Banquet Setup</span>
+                    <span class="group-hover:translate-x-1 transition">Enquire Now <i class="fa-solid fa-arrow-right ml-1"></i></span>
+                </div>
+            </div>
+
+            <!-- Card 4: Anniversary -->
+            <div onclick="selectServiceAndScroll('Anniversary Celebration')" class="cursor-pointer bg-royal-900/80 backdrop-blur-sm rounded-2xl p-6 gold-border-glow transition duration-300 group flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/30 flex items-center justify-center text-gold-400 text-xl mb-4 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gold-300 mb-2">Anniversary Celebrations</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                        Celebrate years of togetherness with warm lighting, customized family dinner packages, live mocktail counter, and special desserts.
+                    </p>
+                </div>
+                <div class="flex items-center justify-between pt-3 border-t border-gold-500/20 text-xs font-semibold text-gold-400">
+                    <span>Intimate & Grand Packages</span>
+                    <span class="group-hover:translate-x-1 transition">Book Event <i class="fa-solid fa-arrow-right ml-1"></i></span>
+                </div>
+            </div>
+
+            <!-- Card 5: Kitty Party -->
+            <div onclick="selectServiceAndScroll('Kitty Party')" class="cursor-pointer bg-royal-900/80 backdrop-blur-sm rounded-2xl p-6 gold-border-glow transition duration-300 group flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/30 flex items-center justify-center text-gold-400 text-xl mb-4 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-mug-hot"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gold-300 mb-2">Kitty Parties & Ladies Gatherings</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                        Special afternoon kitty packages featuring crispy snacks, chaat counter, mocktails, main course combos, and comfortable private seating.
+                    </p>
+                </div>
+                <div class="flex items-center justify-between pt-3 border-t border-gold-500/20 text-xs font-semibold text-gold-400">
+                    <span>Custom Per-Plate Combos</span>
+                    <span class="group-hover:translate-x-1 transition">Reserve Table <i class="fa-solid fa-arrow-right ml-1"></i></span>
+                </div>
+            </div>
+
+            <!-- Card 6: Small Parties & Special Events -->
+            <div onclick="selectServiceAndScroll('Small Party / Special Event')" class="cursor-pointer bg-royal-900/80 backdrop-blur-sm rounded-2xl p-6 gold-border-glow transition duration-300 group flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/30 flex items-center justify-center text-gold-400 text-xl mb-4 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-champagne-glasses"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-gold-300 mb-2">Small Parties & Special Events</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                        Tilak, Baby Shower (Godh Bharai), Farewell, Corporate Meetups, or Festive Family Get-togethers with tailored catering & hall decor.
+                    </p>
+                </div>
+                <div class="flex items-center justify-between pt-3 border-t border-gold-500/20 text-xs font-semibold text-gold-400">
+                    <span>Tailored Catering & Decor</span>
+                    <span class="group-hover:translate-x-1 transition">Get Quote <i class="fa-solid fa-arrow-right ml-1"></i></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- POPULAR MENU & PARTY PLATTER HIGHLIGHTS -->
+    <section id="menu" class="py-14 px-4 bg-royal-900/40 border-y border-gold-500/15">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-10">
+                <span class="text-xs uppercase tracking-[0.2em] text-gold-400 font-semibold">Taste of Shankar Shri</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold gold-gradient-text mt-1">Popular Menu & Event Highlights</h2>
+                <p class="text-slate-300 text-sm sm:text-base mt-2">
+                    Tap <span class="text-gold-300 font-semibold">"+ Add to Order"</span> on any item to automatically add it to your WhatsApp booking notes!
+                </p>
+            </div>
+
+            <!-- Category Tabs -->
+            <div class="flex flex-wrap justify-center gap-2 mb-8" id="menuTabs">
+                <button onclick="filterMenu('all')" class="menu-tab active px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-gold-500 text-royal-950 transition">All Highlights</button>
+                <button onclick="filterMenu('starters')" class="menu-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-royal-800 text-gold-300 border border-gold-500/30 hover:border-gold-400 transition">Starters & Snacks</button>
+                <button onclick="filterMenu('main')" class="menu-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-royal-800 text-gold-300 border border-gold-500/30 hover:border-gold-400 transition">Royal Main Course</button>
+                <button onclick="filterMenu('packages')" class="menu-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-royal-800 text-gold-300 border border-gold-500/30 hover:border-gold-400 transition">Party Thali & Combos</button>
+            </div>
+
+            <!-- Menu Items Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="menuGrid">
+                <!-- Item 1 -->
+                <div data-category="starters" class="menu-item bg-royal-950/80 border border-gold-500/25 rounded-2xl p-4 flex items-center justify-between gap-4 hover:border-gold-400/60 transition">
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-sm border border-emerald-500 flex items-center justify-center"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span></span>
+                            <h4 class="font-bold text-gold-300 text-base">Paneer Tikka & Crispy Starter Platter</h4>
+                        </div>
+                        <p class="text-xs text-slate-400 mt-1">Smoky tandoori paneer, crispy baby corn, hara bhara kebab & mint chutney.</p>
+                        <span class="inline-block mt-2 text-sm font-bold text-white">₹240 <span class="text-xs font-normal text-slate-400">/ Plate</span></span>
+                    </div>
+                    <button type="button" onclick="addItemToNotes('Paneer Tikka & Crispy Starter Platter (₹240)')" class="shrink-0 px-3.5 py-2 rounded-xl bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-gold-300 border border-gold-500/40 text-xs font-bold transition active:scale-95">
+                        + Add
+                    </button>
+                </div>
+
+                <!-- Item 2 -->
+                <div data-category="main" class="menu-item bg-royal-950/80 border border-gold-500/25 rounded-2xl p-4 flex items-center justify-between gap-4 hover:border-gold-400/60 transition">
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-sm border border-emerald-500 flex items-center justify-center"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span></span>
+                            <h4 class="font-bold text-gold-300 text-base">Shankar Shri Special Shahi Paneer</h4>
+                        </div>
+                        <p class="text-xs text-slate-400 mt-1">Rich cashew-tomato royal gravy with soft cottage cheese & aromatic spices.</p>
+                        <span class="inline-block mt-2 text-sm font-bold text-white">₹260 <span class="text-xs font-normal text-slate-400">/ Full</span></span>
+                    </div>
+                    <button type="button" onclick="addItemToNotes('Shankar Shri Special Shahi Paneer (₹350)')" class="shrink-0 px-3.5 py-2 rounded-xl bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-gold-300 border border-gold-500/40 text-xs font-bold transition active:scale-95">
+                        + Add
+                    </button>
+                </div>
+
+                <!-- Item 3 -->
+                <div data-category="main" class="menu-item bg-royal-950/80 border border-gold-500/25 rounded-2xl p-4 flex items-center justify-between gap-4 hover:border-gold-400/60 transition">
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-sm border border-emerald-500 flex items-center justify-center"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span></span>
+                            <h4 class="font-bold text-gold-300 text-base">Dal Makhani & Assorted Naan Basket</h4>
+                        </div>
+                        <p class="text-xs text-slate-400 mt-1">Slow-cooked creamy black lentils served with Butter Naan, Lachha Paratha & Kulcha.</p>
+                        <span class="inline-block mt-2 text-sm font-bold text-white">₹290 <span class="text-xs font-normal text-slate-400">/ Combo</span></span>
+                    </div>
+                    <button type="button" onclick="addItemToNotes('Dal Makhani & Assorted Naan Basket (₹290)')" class="shrink-0 px-3.5 py-2 rounded-xl bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-gold-300 border border-gold-500/40 text-xs font-bold transition active:scale-95">
+                        + Add
+                    </button>
+                </div>
+
+                <!-- Item 4 -->
+                <div data-category="starters" class="menu-item bg-royal-950/80 border border-gold-500/25 rounded-2xl p-4 flex items-center justify-between gap-4 hover:border-gold-400/60 transition">
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-3 h-3 rounded-sm border border-emerald-500 flex items-center justify-center"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span></span>
+                            <h4 class="font-bold text-gold-300 text-base">Chinese Fusion Party Combo</h4>
+                        </div>
+                        <p class="text-xs text-slate-400 mt-1">Veg Manchurian Gravy/Dry, Hakka Noodles, Crispy Chilli Potato & Spring Rolls.</p>
+                        <span class="inline-block mt-2 text-sm font-bold text-white">₹220 <span class="text-xs font-normal text-slate-400">/ Combo</span></span>
+                    </div>
+                    <button type="button" onclick="addItemToNotes('Chinese Fusion Party Combo (₹220)')" class="shrink-0 px-3.5 py-2 rounded-xl bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-gold-300 border border-gold-500/40 text-xs font-bold transition active:scale-95">
+                        + Add
+                    </button>
+                </div>
+
+                <!-- Item 5 -->
+                <div data-category="packages" class="menu-item bg-royal-950/80 border border-gold-500/25 rounded-2xl p-4 flex items-center justify-between gap-4 hover:border-gold-400/60 transition">
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="px-2 py-0.5 rounded bg-gold-500/20 text-gold-300 text-[10px] font-bold uppercase">Party Special</span>
+                            <h4 class="font-bold text-gold-300 text-base">Kitty & Birthday Celebration Package</h4>
+                        </div>
+                        <p class="text-xs text-slate-400 mt-1">Welcome Drink + 2 Starters + Main Course + Pulao + Breads + Dessert (Min 15 Pax).</p>
+                        <span class="inline-block mt-2 text-sm font-bold text-white">₹350 <span class="text-xs font-normal text-slate-400">/ Per Plate</span></span>
+                    </div>
+                    <button type="button" onclick="addItemToNotes('Kitty & Birthday Celebration Package (₹350/plate)')" class="shrink-0 px-3.5 py-2 rounded-xl bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-gold-300 border border-gold-500/40 text-xs font-bold transition active:scale-95">
+                        + Add
+                    </button>
+                </div>
+
+                <!-- Item 6 -->
+                <div data-category="packages" class="menu-item bg-royal-950/80 border border-gold-500/25 rounded-2xl p-4 flex items-center justify-between gap-4 hover:border-gold-400/60 transition">
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="px-2 py-0.5 rounded bg-gold-500/20 text-gold-300 text-[10px] font-bold uppercase">Royal Banquet</span>
+                            <h4 class="font-bold text-gold-300 text-base">Ring Ceremony & Anniversary Feast</h4>
+                        </div>
+                        <p class="text-xs text-slate-400 mt-1">Mocktail Bar + 3 Starters + 2 Paneer & Seasonal Veg + Dal + Sweets + Ice Cream.</p>
+                        <span class="inline-block mt-2 text-sm font-bold text-white">₹599 <span class="text-xs font-normal text-slate-400">/ Per Plate</span></span>
+                    </div>
+                    <button type="button" onclick="addItemToNotes('Ring Ceremony & Anniversary Feast (₹599/plate)')" class="shrink-0 px-3.5 py-2 rounded-xl bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-gold-300 border border-gold-500/40 text-xs font-bold transition active:scale-95">
+                        + Add
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE WHATSAPP ORDER & EVENT BOOKING FORM -->
+    <section id="booking" class="py-16 px-4 max-w-3xl mx-auto">
+        <div class="bg-royal-900/90 backdrop-blur-md rounded-3xl p-6 sm:p-10 gold-border-glow relative overflow-hidden">
+            <!-- Top Gold Accent Line -->
+            <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-gold-600 via-gold-300 to-gold-600"></div>
+
+            <div class="text-center mb-8">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-xs font-semibold mb-3">
+                    <i class="fa-brands fa-whatsapp"></i> Instant WhatsApp Confirmation
+                </div>
+                <h2 class="font-serif text-2xl sm:text-4xl font-bold gold-gradient-text">
+                    Order Food or Book Your Event
+                </h2>
+                <p class="text-slate-300 text-sm mt-2">
+                    Fill in your details below and send directly to <span class="text-gold-300 font-semibold">शंकर श्री Restorent</span> on WhatsApp.
+                </p>
+            </div>
+
+            <!-- Toast Notification for Feedback -->
+            <div id="toastBanner" class="hidden mb-5 p-3.5 rounded-xl bg-gold-500/20 border border-gold-400 text-gold-200 text-xs sm:text-sm flex items-center justify-between">
+                <span id="toastMessage">Item added to your order notes!</span>
+                <button type="button" onclick="hideToast()" class="text-gold-300 hover:text-white ml-3"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+
+            <form id="whatsappBookingForm" onsubmit="sendWhatsAppBooking(event)" class="space-y-5">
+                <!-- Row 1: Customer Name & Phone Number -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="custName" class="block text-xs font-semibold uppercase tracking-wider text-gold-300 mb-1.5">
+                            Your Full Name <span class="text-red-400">*</span>
+                        </label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-3.5 flex items-center text-gold-400/70">
+                                <i class="fa-solid fa-user text-sm"></i>
+                            </span>
+                            <input type="text" id="custName" required placeholder="e.g. Rahul Sharma"
+                                class="w-full pl-10 pr-4 py-3 rounded-xl bg-royal-950/90 border border-gold-500/30 text-white placeholder-slate-500 focus:outline-none focus:border-gold-400 transition text-sm">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="custPhone" class="block text-xs font-semibold uppercase tracking-wider text-gold-300 mb-1.5">
+                            Mobile / WhatsApp Number <span class="text-red-400">*</span>
+                        </label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-3.5 flex items-center text-gold-400/70">
+                                <i class="fa-solid fa-phone text-sm"></i>
+                            </span>
+                            <input type="tel" id="custPhone" required placeholder="e.g. 9876543210"
+                                class="w-full pl-10 pr-4 py-3 rounded-xl bg-royal-950/90 border border-gold-500/30 text-white placeholder-slate-500 focus:outline-none focus:border-gold-400 transition text-sm">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 2: Service / Event Type -->
+                <div>
+                    <label for="serviceType" class="block text-xs font-semibold uppercase tracking-wider text-gold-300 mb-1.5">
+                        Select Service / Event Type <span class="text-red-400">*</span>
+                    </label>
+                    <div class="relative">
+                        <span class="absolute inset-y-0 left-3.5 flex items-center text-gold-400/70">
+                            <i class="fa-solid fa-champagne-glasses text-sm"></i>
+                        </span>
+                        <select id="serviceType" required
+                            class="w-full pl-10 pr-10 py-3 rounded-xl bg-royal-950/90 border border-gold-500/30 text-white focus:outline-none focus:border-gold-400 transition text-sm appearance-none">
+                            <option value="Food Order (Restaurant)">🍽️ Food Order (Restaurant / Home Delivery)</option>
+                            <option value="Small Party">🥂 Small Party / Family Gathering</option>
+                            <option value="Birthday Party">🎂 Birthday Celebration</option>
+                            <option value="Ring Ceremony">💍 Ring Ceremony / Engagement</option>
+                            <option value="Anniversary Celebration">❤️ Anniversary Celebration</option>
+                            <option value="Kitty Party">☕ Kitty Party</option>
+                            <option value="Special Event">✨ Special Event / Custom Catering</option>
+                        </select>
+                        <span class="absolute inset-y-0 right-3.5 flex items-center text-gold-400 pointer-events-none">
+                            <i class="fa-solid fa-chevron-down text-xs"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Row 3: Event/Order Date & Number of Guests -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="eventDate" class="block text-xs font-semibold uppercase tracking-wider text-gold-300 mb-1.5">
+                            Order / Event Date <span class="text-red-400">*</span>
+                        </label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-3.5 flex items-center text-gold-400/70">
+                                <i class="fa-solid fa-calendar-days text-sm"></i>
+                            </span>
+                            <input type="date" id="eventDate" required
+                                class="w-full pl-10 pr-4 py-3 rounded-xl bg-royal-950/90 border border-gold-500/30 text-white focus:outline-none focus:border-gold-400 transition text-sm [color-scheme:dark]">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="guestCount" class="block text-xs font-semibold uppercase tracking-wider text-gold-300 mb-1.5">
+                            Number of Guests / People
+                        </label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-3.5 flex items-center text-gold-400/70">
+                                <i class="fa-solid fa-users text-sm"></i>
+                            </span>
+                            <input type="number" id="guestCount" min="1" max="1000" placeholder="e.g. 25 (or leave blank for food order)"
+                                class="w-full pl-10 pr-4 py-3 rounded-xl bg-royal-950/90 border border-gold-500/30 text-white placeholder-slate-500 focus:outline-none focus:border-gold-400 transition text-sm">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 4: Custom Notes / Food Items / Address -->
+                <div>
+                    <div class="flex items-center justify-between mb-1.5">
+                        <label for="customNotes" class="block text-xs font-semibold uppercase tracking-wider text-gold-300">
+                            Food Items, Decoration Request or Delivery Address
+                        </label>
+                        <button type="button" onclick="clearNotes()" class="text-[11px] text-slate-400 hover:text-gold-300 underline">
+                            Clear Notes
+                        </button>
+                    </div>
+                    <textarea id="customNotes" rows="4" placeholder="Write your food order items, preferred time (Lunch/Dinner), decoration theme, or delivery address..."
+                        class="w-full p-3.5 rounded-xl bg-royal-950/90 border border-gold-500/30 text-white placeholder-slate-500 focus:outline-none focus:border-gold-400 transition text-sm"></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    <button type="submit"
+                        class="sm:col-span-2 py-4 px-6 rounded-2xl bg-gradient-to-r from-emerald-500 via-emerald-600 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-white font-bold text-base sm:text-lg shadow-xl shadow-emerald-950/60 transition transform active:scale-[0.99] flex items-center justify-center gap-3">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                        <span>Book via WhatsApp</span>
+                    </button>
+                    <a href="tel:+919955276942"
+                        class="py-4 px-5 rounded-2xl bg-royal-800 hover:bg-royal-700 border border-gold-500/40 text-gold-300 font-bold text-base shadow-lg transition transform active:scale-[0.99] flex items-center justify-center gap-2.5">
+                        <i class="fa-solid fa-phone text-gold-400"></i>
+                        <span>Call Direct</span>
+                    </a>
+                </div>
+
+                <p class="text-center text-xs text-slate-400">
+                    Direct Booking & Enquiry Helpline: <a href="tel:+919955276942" class="text-gold-300 font-semibold hover:underline">+91 99552 76942</a>
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-royal-950 border-t border-gold-500/20 pt-10 pb-24 sm:pb-10 px-4">
+        <div class="max-w-5xl mx-auto text-center">
+            <h3 class="font-hindi text-2xl font-bold text-gold-300">शंकर श्री <span class="font-serif italic text-white">Restorent</span></h3>
+            <p class="text-slate-400 text-xs sm:text-sm mt-1">
+                Restaurant • Small Parties • Birthday • Ring Ceremony • Anniversary • Kitty Party • Special Events
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-6 mt-6 text-xs sm:text-sm text-slate-300">
+                <a href="tel:+919955276942" class="flex items-center gap-2 hover:text-gold-300 transition">
+                    <i class="fa-solid fa-phone text-gold-400"></i>
+                    <span>Call: +91 99552 76942</span>
+                </a>
+                <a href="https://wa.me/919955276942" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 hover:text-emerald-400 transition">
+                    <i class="fa-brands fa-whatsapp text-emerald-400"></i>
+                    <span>WhatsApp: +91 99552 76942</span>
+                </a>
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-clock text-gold-400"></i>
+                    <span>Open Daily: 07:00 AM – 11:00 PM</span>
+                </div>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-slate-800 text-xs text-slate-500">
+                &copy; <span id="currentYear"></span> Shankar Shri Restaurant (शंकर श्री Restorent). All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Quick Call & WhatsApp Buttons (Mobile Friendly) -->
+    <div class="fixed bottom-5 right-5 z-50 flex items-center gap-2.5">
+        <a href="tel:+919955276942" aria-label="Call Shankar Shri Restaurant"
+           class="bg-gradient-to-r from-gold-400 to-gold-600 hover:from-gold-300 hover:to-gold-500 text-royal-950 px-4 py-3 rounded-full shadow-2xl shadow-black/60 flex items-center gap-2 font-bold text-sm transition transform hover:scale-105">
+            <i class="fa-solid fa-phone text-base"></i>
+            <span>Call Now</span>
+        </a>
+        <a href="#booking" aria-label="Quick WhatsApp Booking"
+           class="bg-emerald-500 hover:bg-emerald-400 text-white px-4 py-3 rounded-full shadow-2xl shadow-black/60 flex items-center gap-2 font-bold text-sm transition transform hover:scale-105">
+            <i class="fa-brands fa-whatsapp text-xl"></i>
+            <span class="hidden sm:inline">WhatsApp Order</span>
+        </a>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // =========================================================================
+        // OWNER CONFIGURATION:
+        // Configured with Shankar Shri Restaurant's official WhatsApp number (+91 99552 76942)
+        // =========================================================================
+        const RESTAURANT_WHATSAPP_NUMBER = "919955276942";
+
+        // Initialize default date to today & current year in footer
+        document.addEventListener("DOMContentLoaded", () => {
+            const today = new Date().toISOString().split("T")[0];
+            const dateInput = document.getElementById("eventDate");
+            if (dateInput) {
+                dateInput.value = today;
+                dateInput.min = today;
+            }
+            document.getElementById("currentYear").textContent = new Date().getFullYear();
+        });
+
+        // Show subtle toast message
+        function showToast(msg) {
+            const banner = document.getElementById("toastBanner");
+            const text = document.getElementById("toastMessage");
+            text.textContent = msg;
+            banner.classList.remove("hidden");
+            clearTimeout(window.toastTimeout);
+            window.toastTimeout = setTimeout(() => {
+                banner.classList.add("hidden");
+            }, 4000);
+        }
+
+        function hideToast() {
+            document.getElementById("toastBanner").classList.add("hidden");
+        }
+
+        // Pre-select a service when clicking a Service Card and scroll smoothly to form
+        function selectServiceAndScroll(serviceValue) {
+            const selectEl = document.getElementById("serviceType");
+            selectEl.value = serviceValue;
+
+            const bookingSection = document.getElementById("booking");
+            bookingSection.scrollIntoView({ behavior: "smooth" });
+            showToast(`Selected "${serviceValue}". Complete your details below!`);
+        }
+
+        // Add Menu Item directly into the Custom Notes textarea
+        function addItemToNotes(itemText) {
+            const notesEl = document.getElementById("customNotes");
+            const currentVal = notesEl.value.trim();
+            notesEl.value = currentVal ? `${currentVal}\n• ${itemText}` : `• ${itemText}`;
+            showToast(`Added "${itemText}" to your order notes!`);
+        }
+
+        function clearNotes() {
+            document.getElementById("customNotes").value = "";
+        }
+
+        // Filter Menu Items by Category
+        function filterMenu(category) {
+            const items = document.querySelectorAll(".menu-item");
+            const tabs = document.querySelectorAll(".menu-tab");
+
+            tabs.forEach(tab => {
+                tab.classList.remove("bg-gold-500", "text-royal-950", "font-bold");
+                tab.classList.add("bg-royal-800", "text-gold-300", "border", "border-gold-500/30");
+            });
+
+            event.target.classList.remove("bg-royal-800", "text-gold-300", "border", "border-gold-500/30");
+            event.target.classList.add("bg-gold-500", "text-royal-950", "font-bold");
+
+            items.forEach(item => {
+                if (category === "all" || item.dataset.category === category) {
+                    item.classList.remove("hidden");
+                } else {
+                    item.classList.add("hidden");
+                }
+            });
+        }
+
+        // Format form data into a clean WhatsApp message and open WhatsApp
+        function sendWhatsAppBooking(e) {
+            e.preventDefault();
+
+            const name = document.getElementById("custName").value.trim();
+            const phone = document.getElementById("custPhone").value.trim();
+            const service = document.getElementById("serviceType").value;
+            const dateRaw = document.getElementById("eventDate").value;
+            const guests = document.getElementById("guestCount").value.trim();
+            const notes = document.getElementById("customNotes").value.trim();
+
+            // Format date nicely (DD-MM-YYYY)
+            let formattedDate = dateRaw;
+            if (dateRaw && dateRaw.includes("-")) {
+                const [y, m, d] = dateRaw.split("-");
+                formattedDate = `${d}-${m}-${y}`;
+            }
+
+            // Build clean WhatsApp message
+            let message = `*🙏 Namaste शंकर श्री Restorent!*\n`;
+            message += `I would like to place a booking/order:\n\n`;
+            message += `*👤 Name:* ${name}\n`;
+            message += `*📞 Phone:* ${phone}\n`;
+            message += `*🎉 Service/Event:* ${service}\n`;
+            message += `*📅 Date:* ${formattedDate}\n`;
+            if (guests) {
+                message += `*👥 Guests:* ${guests} People\n`;
+            }
+            if (notes) {
+                message += `*📝 Details / Items:*\n${notes}\n`;
+            }
+            message += `\nPlease confirm availability & details. Thank you!`;
+
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappUrl = `https://wa.me/${RESTAURANT_WHATSAPP_NUMBER}?text=${encodedMessage}`;
+
+            window.open(whatsappUrl, "_blank");
+        }
+    </script>
+</body>
+</html>
